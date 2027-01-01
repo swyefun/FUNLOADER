@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FUNLOADER</string>
+    <string-array name="xposedscope">
+        <item>io.github.vvb2060.mahoshojo</item>
+    </string-array>
+</resources>
